@@ -242,3 +242,17 @@ src/
 - [Confluence Macros](https://confluence.atlassian.com/doc/macros-139386.html)
 - [CommonMark Spec](https://spec.commonmark.org/)
 - [GitHub Flavored Markdown](https://github.github.com/gfm/)
+
+## Agents
+
+This project uses specialized agents for development workflows. See [.claude/agents.md](.claude/agents.md) for detailed agent definitions.
+
+### Development Agent
+Implements new features and converters following Confluence Storage Format specification.
+
+**When to use:** Adding new Markdown element support, implementing converters, fixing bugs.
+
+### Test Agent
+Writes and runs tests, ensures code quality and correctness.
+
+**When to use:** Adding tests, running tests, verifying conversion accuracy.

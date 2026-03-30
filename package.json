@@ -1,9 +1,17 @@
 {
   "name": "markdown-to-confluence",
   "version": "0.1.0",
-  "description": "Convert Markdown to Confluence storage format",
+  "description": "Convert Markdown to Confluence Storage Format (XHTML)",
   "license": "MIT",
-  "author": "",
+  "author": "joebnb",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joebnb/markdown-confluence.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joebnb/markdown-confluence/issues"
+  },
+  "homepage": "https://github.com/joebnb/markdown-confluence#readme",
   "type": "module",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
@@ -20,14 +28,22 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "clean": "rm -rf dist",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
     "prepublishOnly": "npm run clean && npm run build"
   },
   "devDependencies": {
-    "typescript": "^6.0.2"
+    "@types/node": "^25.5.0",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.2"
   },
   "keywords": [
     "markdown",
     "confluence",
-    "converter"
+    "converter",
+    "atlassian",
+    "xhtml",
+    "storage-format"
   ]
 }
